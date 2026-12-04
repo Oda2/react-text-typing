@@ -57,7 +57,7 @@
     "@microsoft/api-extractor": "^7.60.1",
     "@storybook/addon-docs": "^10.6.8",
     "@storybook/addon-links": "^10.6.8",
-    "@storybook/react": "^10.6.8",
+    "@storybook/react": "^10.6.9",
     "@storybook/react-vite": "^10.6.8",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",

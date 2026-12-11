@@ -68,7 +68,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react-swc": "^4.3.3",
     "@vitest/coverage-v8": "^5.1.2",
-    "cypress": "^16.4.0",
+    "cypress": "^16.5.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-jest-dom": "^5.12.0",

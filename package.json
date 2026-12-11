@@ -55,7 +55,7 @@
   },
   "devDependencies": {
     "@microsoft/api-extractor": "^7.60.2",
-    "@storybook/addon-docs": "^10.6.8",
+    "@storybook/addon-docs": "^11.0.3",
     "@storybook/addon-links": "^10.6.8",
     "@storybook/react": "^10.6.8",
     "@storybook/react-vite": "^10.6.9",

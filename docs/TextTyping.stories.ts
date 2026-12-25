@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react';
-import { TextTyping, type ITextTypingProps } from './TextTyping';
+import { TextTyping, type ITextTypingProps } from '../lib/TextTyping';
 
 const meta = {
   title: 'TextTyping',

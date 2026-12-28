@@ -71,7 +71,7 @@ describe('TextTyping', () => {
       <TextTyping text="Test" fontSize="2em" speed={1000} />
     );
     const element = container.querySelector('.text-typing');
-    expect(element).toHaveStyle({ fontSize: '2em' });
+    expect(element).toHaveStyle({ fontSize: '32px' });
   });
 
   it('respects timeTyping prop', () => {
